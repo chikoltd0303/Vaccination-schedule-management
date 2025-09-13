@@ -1,1 +1,1 @@
-# Vaccination-schedule-management
+Advanced Horse Vaccine App

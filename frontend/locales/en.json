@@ -1,0 +1,22 @@
+{
+  "title": "Horse Vaccine Records",
+  "add_horse": "Add Horse",
+  "name": "Name",
+  "category": "Category",
+  "birthdate": "Birthdate",
+  "create": "Create",
+  "records": "Records",
+  "add_record": "Add Record",
+  "vaccine_type": "Vaccine Type",
+  "manufacturer": "Manufacturer",
+  "lot_no": "Lot No",
+  "latest_date": "Latest Date",
+  "next_date": "Next Date",
+  "schedule_preview": "Schedule Preview",
+  "submit": "Submit",
+  "broodmare": "Broodmare",
+  "racehorse": "Racehorse",
+  "two_year_old": "2yo",
+  "yearling": "Yearling",
+  "foal": "Foal"
+}

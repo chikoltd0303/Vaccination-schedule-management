@@ -1,0 +1,22 @@
+{
+  "title": "\u99ac\u306e\u30ef\u30af\u30c1\u30f3\u63a5\u7a2e\u8a18\u9332",
+  "add_horse": "\u99ac\u3092\u8ffd\u52a0",
+  "name": "\u99ac\u540d",
+  "category": "\u533a\u5206",
+  "birthdate": "\u751f\u5e74\u6708\u65e5",
+  "create": "\u767b\u9332",
+  "records": "\u63a5\u7a2e\u8a18\u9332",
+  "add_record": "\u8a18\u9332\u3092\u8ffd\u52a0",
+  "vaccine_type": "\u30ef\u30af\u30c1\u30f3\u7a2e\u985e",
+  "manufacturer": "\u30e1\u30fc\u30ab\u30fc",
+  "lot_no": "\u30ed\u30c3\u30c8",
+  "latest_date": "\u6700\u65b0\u63a5\u7a2e\u65e5",
+  "next_date": "\u6b21\u56de\u63a5\u7a2e\u65e5",
+  "schedule_preview": "\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u8a66\u7b97",
+  "submit": "\u4fdd\u5b58",
+  "broodmare": "\u7e41\u6b96",
+  "racehorse": "\u7af6\u8d70\u99ac",
+  "two_year_old": "2\u6b73",
+  "yearling": "1\u6b73",
+  "foal": "\u5f53\u6b73"
+}

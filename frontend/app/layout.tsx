@@ -1,0 +1,2 @@
+import AuthBar from '../components/AuthBar'; import I18nProvider from '../components/I18nProvider';
+export default function RootLayout({children}:{children:React.ReactNode}){ return (<html lang="ja"><body style={{fontFamily:'system-ui',padding:20,maxWidth:1000,margin:'0 auto'}}><div style={{display:'flex',justifyContent:'space-between',marginBottom:16}}><div>🐴 VeTech Scribo — Vaccines</div><AuthBar/></div><I18nProvider>{children}</I18nProvider></body></html>); }
